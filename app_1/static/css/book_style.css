@@ -1,0 +1,98 @@
+main {
+    font-family: cursive;
+    font-size: large;
+    margin: 20px;
+
+    #bottom_section {
+        margin-top: 30px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+
+        #left_side {
+            flex: 1.25;
+            margin-right: 200px;
+        }
+
+        #right_side {
+            flex: 1;
+        }
+    }
+}
+
+form {
+    text-align: left;
+}
+
+h2 {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+
+    >div:first-child {
+        flex: 1;
+    }
+
+    >div:nth-child(2) {
+        flex: 1;
+    }
+}
+
+#submit_div {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* to stretch inputs and textarea to the end */
+input,
+textarea {
+    width: 100%;
+}
+
+button {
+    border: 2px solid black;
+    box-shadow: 2px 2px;
+    margin-bottom: 20px;
+}
+form{
+    display: inline;
+    #delete_b{
+        background-color: red;
+        color: white;
+    }
+    
+}
+#logout {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+#line_div {
+    border: 1px solid black;
+    width: 100%;
+}
+
+.user_div {
+    margin-bottom: 10px;
+}
+
+/* .fav_unfav_anchor {
+    background-color: red;
+} */
+
+.errors_div {
+    position: fixed;
+    left: 30px;
+    top: 80%;
+
+    .messages {
+        color: red;
+    }
+}
